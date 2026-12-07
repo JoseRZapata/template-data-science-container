@@ -12,7 +12,7 @@ repos:
         args: [--maxkb=100000] # 100MB
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-dependabot
 
@@ -39,7 +39,7 @@ repos:
           - --config-file=.code_quality/mypy.ini
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.0
+    rev: v4.20.1
     hooks:
       - id: commitizen
       - id: commitizen-branch
